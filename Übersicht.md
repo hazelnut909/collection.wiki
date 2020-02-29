@@ -1,28 +1,32 @@
 
 ### Intro
 
-Die folgedne Sammlung von Stichpunkten soll als gedankenstütze all jenen helfen
+Sammlung von Stichpunkten  als Gedankenstütze für all jene, die
+erst später auf den Zug aufgesprungen sind.
 
-### Vortwort / Ausgangslage
+
+
+### Vorwort / Ausgangslage
 - Der Staat wird dich nicht schützen
-- die medien werden dich nicht informieren
-- du wirst NICHT an corona-infektion sterben (gilt für 99% der leser)
-- du bist auf dich und deine community gestellt
-- das gesundheitssystem wird, da nichts unternommen wurde, die weiterverbreitung einzudämmen, an einem punkt komplett kollabieren
-- je besser du vorbereitet bist, desto einfacher kannst du und deine community den sturm überstehen
+- die Medien werden dich nicht informieren
+- du wirst NICHT an Corona-Infektion sterben (gilt für 99% der leser)
+- du bist auf Dich und Deine Community gestellt
+- das Gesundheitssystem wird, da nichts unternommen wurde, um die Weiterverbreitung einzudämmen, an einem Punkt komplett kollabieren
+- je besser du vorbereitet bist, desto einfacher kannst du und deine Community den Sturm überstehen: Seemänner sind seit Jahrtausenden auf den Ozeanen unterwegs; was machen Sie, wenn ein Sturm aufzieht? Richtig, Sturmfest und abwettern
 - glaube nicht jeden scheiß und suche information, nicht hysterie
 - in DE wird flächendeckend NICHT getestet, im Gegensatz zu Süd-Korea, China und Italien
 - lies über die spanische Grippe; ggfs kann es sinnvoll sein, in der ersten Welle infiziert zu werden (siehe: du wirst NICHT sterben)
-- die vorbereitungen, die du dennoch treffen sollten gelten zu 30% der Krankheit und 70% den zu erwartenden Risiken bei einem krankenstand von 30% der bevölkerung
+- die Vorbereitungen, die du dennoch treffen solltest, gelten zu 30% der Krankheit und 70% den zu erwartenden Risiken bei einem Krankenstand von 30% der bevölkerung
 - Risiko1: Zusammenbruch des Gesundheitssystems; gefährdet: die schweren Fälle
-- Risiko2: Zusammenbruch/Verzögerung bei Lieferketten, sp. wenn die Zwischenlager leer sind; du solltest auf diesen fall vorbereitet sein und alles fürs Überleben und Krankwerden für mind 14 Tage, besser 4 Wochen zu Hause haben
+- Risiko2: Zusammenbruch/Verzögerung bei Lieferketten, sp. wenn die Zwischenlager leer sind; du solltest auf diesen Fall vorbereitet sein und alles fürs Überleben und Krankwerden für mind 14 Tage, besser 4 Wochen zu Hause haben. Wenn Du mehr hast, kannst Du anderen helfen
 - es ist NICHT zu erwarten, dass Strom, Wasser usw nicht mehr funktionieren werden; der Vektor ist momentan eher unwahrscheinlich
 - Point of no return: Wenn das Internet abgestellt wird.
 
 ### selbstschutz / maßnahmen, um die ausbreitungsgeschwindigkeit einzudämmen, wenn das virus in deiner gegend auftaucht
 - DONT PANIC
 - bildet communities
-- gehe davon aus, dass all public areas are contaminated
+- geht davon aus, dass alle öffentlichen Bereiche kontaminiert sind
+- bleibt zu hause
 - nichts anfassen, wo andere hände waren (türen, einkaufswagen, geldautomaten .... ); wenn, dann mit einmalhandschuhen, diese AUF DIE RICHTIGE METHODE ausziehen und droppen; trotzdem hände waschen danach
 - masken sind gut als 1. selbstschutz (man fasst sich nicht ins gesicht) und schutz anderer, falls man infiziert ist ohne symptome
 - keine reisen und keine menschenansammlungen
@@ -31,6 +35,9 @@ Die folgedne Sammlung von Stichpunkten soll als gedankenstütze all jenen helfen
 - cough and sneezes spread deseases
 - fäkalien sind kontaminiert; durchfall/pinkeln spritzfaktor nicht vergessen, auch flush/aerosol-faktor beim spülen -> klodeckel runter beim spülen; oberflächendesinfektion danach, wenn nötig
 - kalkulation: verdoppelung der bekannten fälle alle 2 tage
+- lies nur einmal am Tag Updates zu den Fallzahlen/Twitter etc; informiere dich, aber hysterisiere dich nicht; das schwächt nur Dein Immunsystem
+
+
 
 
 ### dekontamination
@@ -69,7 +76,7 @@ im zweifel mit händedesinfektion mit desinfektionsmittel
 ### übertragungen
 - eher nicht airborne (anniesen/anhusten ausgenommen)
 - kontaktkontamination primär über hände (virus schlägt sich auf oberflächen nieder)
-- problem ist langlebigkeit des virus
+- problem ist langlebigkeit des virus and den oberflächen (mehrere Tage)
 - zeit zwischen ansteckung und ausbruch: 3 - 5 tage
 - zeit zwischen ausbruch und schwerwiegenden komplikationen (wenn dann): 1-2 tage
 - zeit bis zum recoveren: avg 11, 8-15 tage je nach verlauf
@@ -81,6 +88,8 @@ im zweifel mit händedesinfektion mit desinfektionsmittel
 ### vorbereitung
 - prepping as you can
 - wenn du heute erst mit prepping anfängst, Viel Glück!
+- halte Dein Auto immer vollgetankt
+
 
 ### quellen, denen ich traue
 - Dr. John Campbell, https://www.youtube.com/watch?v=IkdPFCStA38
@@ -92,3 +101,4 @@ im zweifel mit händedesinfektion mit desinfektionsmittel
 ### ein paar links
 - allg info zum virus, ausbreitung, entwicklung etc https://www.youtube.com/watch?v=dnE9O-vV-ws
 - protect your familly: https://www.youtube.com/watch?v=IkdPFCStA38
+- Coronavirus, Protect yourself and family https://www.youtube.com/watch?v=RECcmQQQOj8
