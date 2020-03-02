@@ -99,6 +99,14 @@ im zweifel mit händedesinfektion mit desinfektionsmittel
 - alle Ministerien und Minister Bundes.*
 
 ### ein paar links
+
+#### Videos
+
 - allg info zum virus, ausbreitung, entwicklung etc https://www.youtube.com/watch?v=dnE9O-vV-ws
 - protect your familly: https://www.youtube.com/watch?v=IkdPFCStA38
 - Coronavirus, Protect yourself and family https://www.youtube.com/watch?v=RECcmQQQOj8
+
+#### Artikel
+
+
+- eine Prognose aus Österreich https://www.diepresse.com/5775553/coronavirus-eine-pandemie-wie-2009-die-schweinegrippe
